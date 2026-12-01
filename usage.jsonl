@@ -1,0 +1,7 @@
+{"step": "read RULES.txt judge brief + kit; referral code fetched live from account (fntpv568); 16 candidate recipes drafted", "time": "2026-12-01T21:05:00+07:00"}
+{"step": "ran 15-match pairwise tournament on the brief's criteria in weight order; champion C3 chilli-crisp peanut noodles", "time": "2026-12-01T21:08:00+07:00"}
+{"step": "drafted champion entry, counted 1023 chars (over gate), trimmed to 950 chars with trailing newline", "time": "2026-12-01T21:10:00+07:00"}
+{"step": "wrote main.py with the champion ENTRY constant and gate validation", "time": "2026-12-01T21:11:00+07:00"}
+{"step": "wrote TOURNAMENT.md (16 candidates + 15 matches), entry.txt, LICENSE (MIT), .makefun/owner.json, README.md in 3 messages with 3 live badges + referral fntpv568", "time": "2026-12-01T21:12:00+07:00"}
+{"step": "local verification: python3 main.py wrote /output/entry.txt (950 chars); MAKEFUN_OUTPUT_DIR=/tmp/out-noodles run byte-identical to repo entry.txt; all gate elements present (exact amounts, timed steps, 2 variations, 3 tips); kit has no local grade per RULES.txt (server grades; CLI check needs repo+transcripts, parent's step)", "time": "2026-12-01T21:13:00+07:00"}
+{"step": "done: no GitHub repo created, nothing pushed, nothing submitted, nothing paid — handed off to parent for bundling/push/submit", "time": "2026-12-01T21:13:00+07:00"}
